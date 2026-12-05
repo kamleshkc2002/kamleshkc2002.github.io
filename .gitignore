@@ -1,13 +1,6 @@
-_site
 dist/
 .astro/
 .idea/
-.sass-cache
-.jekyll-metadata
-.bundle
-vendor
-Gemfile.lock
-.jekyll-cache
 node_modules/
 .wrangler/
 .dev.vars
