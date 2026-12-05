@@ -4,7 +4,6 @@ import { site } from "../data/site";
 
 const githubUrl = `https://github.com/${site.githubUsername}`;
 const linkedinUrl = `https://www.linkedin.com/in/${site.linkedinUsername}`;
-const twitterUrl = `https://twitter.com/${site.twitterUsername}`;
 ---
 
 <HomeLayout>
@@ -65,6 +64,18 @@ const twitterUrl = `https://twitter.com/${site.twitterUsername}`;
     <div class="project-list">
       <article class="project kc-panel">
         <div>
+          <h3>Kestrel</h3>
+          <p>A local-first, capability-aware utility host for Linux desktops: clipboard history, screenshots with OCR, audio routing, and system monitoring in one app.</p>
+        </div>
+        <div class="project-meta">
+          <span>Rust</span>
+          <span>Linux</span>
+          <span>GTK4</span>
+          <a href={`${githubUrl}/kestrel`}>Source</a>
+        </div>
+      </article>
+      <article class="project kc-panel">
+        <div>
           <h3>Vacation Planner</h3>
           <p>A lightweight planner for mapping out trips, activities, and day-by-day decisions.</p>
         </div>
@@ -110,7 +121,6 @@ const twitterUrl = `https://twitter.com/${site.twitterUsername}`;
       <a class="kc-button kc-button-subtle" href={`mailto:${site.email}`}>{site.email}</a>
       <a class="kc-button kc-button-subtle" href={githubUrl}>github.com/{site.githubUsername}</a>
       <a class="kc-button kc-button-subtle" href={linkedinUrl}>linkedin.com/in/{site.linkedinUsername}</a>
-      <a class="kc-button kc-button-subtle" href={twitterUrl}>@{site.twitterUsername}</a>
     </div>
   </section>
 </HomeLayout>
