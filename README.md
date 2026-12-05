@@ -4,7 +4,7 @@ Personal website for Kamlesh Chhetty, built with Astro and hosted on GitHub Page
 
 ## Local development
 
-Use Node 22.12.0 or newer. If your version manager supports it, `.node-version` selects the expected runtime.
+Use Node 22.23.4 or newer. If your version manager supports it, `.node-version` selects the expected runtime.
 
 ```sh
 npm install
